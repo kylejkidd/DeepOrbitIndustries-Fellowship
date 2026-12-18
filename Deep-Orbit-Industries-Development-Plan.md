@@ -12,7 +12,7 @@ The solo career already lets Ivo choose a buyer and dispatch Nia with a load whi
 
 I’d use the grant to put the pallet decision into a base the player has already built. Prepare a shipment for Ridge Foundry, leave Nia in charge and investigate an optional clue at North Spur. The test is whether players can look at the yard and explain what happened to the order when they return.
 
-I want encounters to arise from changing supplies, demand and independent crew decisions. The standalone Freight 04 demo stages one example so I can test the same situation twice. A pilot who stops for ore finds the motor still on the crane. Can players connect a choice to its consequences just as clearly when a crew has done the work out of sight?
+I want encounters to arise from changing supplies, demand and independent crew decisions. In the Windows demo, A Day on Talus lets you build and staff a working yard. Freight 04 stages a possible consequence of a shortage so I can test the same situation twice. A pilot who stops for ore finds the motor still on the crane. Can players connect a choice to its consequences just as clearly when a crew has done the work out of sight?
 
 ## Proposed budget
 

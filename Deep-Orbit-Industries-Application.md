@@ -11,6 +11,12 @@ I want to walk down the aisle of my ship, look out at a mine I built and see ano
 
 Sims are computer-controlled people with jobs in the world. My goal is to let you decide how they work together. When the depot fills up, who finds a buyer? Who gets the cargo there? If raiders turn up, who stays to defend the mine?
 
+## Try it on Talus
+
+In [A Day on Talus](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-Windows.zip), walk through the Kestrel to the pilot seat and fly out to survey North Spur. Back at Sunridge, power the freight mast, release a mining crawler and place crew quarters on your plot. Hire Nia to get the loader running and Ivo to find a buyer. You can watch the delivery or walk away and wait for your first payment.
+
+When Colony Port calls for help, stay and manage the yard or take the call to start **Freight 04**. Both starting points are available from the same Windows menu.
+
 ## Inside the wider game
 
 **Explore for resources.** The expedition starts on the Moon with a coolant leak. Step through the airlock, mine ice and make a plate to patch the ship. Later you can fly to Mars, land on an asteroid to sample an outcrop or sell a survey reading to a crew looking for ore.
@@ -33,7 +39,7 @@ In the career, a mill pays extra when it has no ore in stock or on the way. A ri
 
 I want that call to depend on who’s nearby, what they’re carrying and what the port needs. On another day a sim might beat you to the sale and you’d never hear the call.
 
-The standalone demo stages the incident so reviewers can replay it. Stop for ore and you reach the quay with the motor still on the crane. Fly direct and the crew has already unloaded it. Either way, you ride the lift you helped fix. The [pitch deck](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Deep-Orbit-Industries-Pitch.pdf) shows the wider game’s base building, crew management and walkable ship interiors.
+For the demo I staged the call after the first sale. You can also start Freight 04 directly and replay the incident. Stop for ore and you reach the quay with the motor still on the crane. Fly direct and the crew has already unloaded it. Either way, you ride the lift you helped fix. The [pitch deck](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Deep-Orbit-Industries-Pitch.pdf) shows the wider game’s base building, crew management and walkable ship interiors.
 
 ## Audience and release
 
