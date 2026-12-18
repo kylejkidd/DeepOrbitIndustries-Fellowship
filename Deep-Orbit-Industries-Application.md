@@ -33,7 +33,7 @@ Back at Sunridge, step out through the hatch and connect the yard to power. Send
 
 You can follow the truck or walk away and wait for the payment. In one test, Ivo chose Ridge Foundry’s bid of 144 MER over an offer of 108 MER. The receipt showed what the yard earned after fees. MER is the game’s currency.
 
-After the first sale, Colony Port calls for help. Stay and manage the yard, or answer the call to start a separate Freight 04 run at Meridian Grand Station. The two runs have separate accounts.
+After the first sale, press **E** to read Colony Port’s call for help. Press **N** to stay and manage the yard or **Y** to start a separate Freight 04 run at Meridian Grand Station. Your yard earnings stay separate from the freight payment.
 
 ### 2. Freight 04
 
@@ -66,11 +66,21 @@ I staged this incident so players can replay both choices. In the game I’m bui
 
 **Sell what you learn.** In the Lantern Street career, fly through a narrow pass, prove the route saves fuel and sell your recorded turns. Ride with the buyer and watch another pilot take your line through the rocks.
 
-## Audience and release
+## Who I’m building this for
 
-I’m building for players who enjoy making things as much as flying them. The campaign teaches the tools through jobs, then the same pilot can keep building a business in the solo sandbox. The game also supports local network play, including a second player operating a ship’s guns. Community servers are a longer-term goal.
+I’m making this for players who enjoy building things as much as flying them. The campaign introduces the tools through jobs. The same pilot can then keep building a business in the solo sandbox. The wider game also supports local network play, including a second player operating a ship’s guns.
 
-I plan to self-publish on Steam for Windows in **February 2028** after a Windows beta in late 2027. The first release focuses on the solo career. The project has no outside funding or signed publishing or distribution arrangements.
+## What I’ve built
+
+I’m developing Deep Orbit Industries in Unity 6 and C#. In A Day on Talus, I’ve connected first-person flight and base construction to a working freight market. I can walk away from the loading bay and see which bid Ivo chose, where Nia delivered the ore and what the yard earned after fees.
+
+## What I plan to ship
+
+I plan to self-publish on Steam for Windows in **February 2028**, following a Windows beta in December 2027. My priority is a complete solo career. You repair your first ship on the Moon, build a base on Talus and hire a crew that can earn repeat income from ore deliveries while you explore.
+
+I’ll test that career from a fresh install through two paid deliveries. When you leave the yard or reload a save, your crew’s orders and cargo should stay intact, and each shipment should pay exactly once. I’ll prioritize that reliability and the choices that make each trip worth replaying. Community servers and further expansion of the universe can follow later.
+
+The project has no outside funding or signed publishing or distribution arrangements.
 
 ## What the Fellowship would change
 
@@ -78,6 +88,8 @@ Can a player leave a crew in charge and understand the outcome on returning? In 
 
 I’d bring that decision into a saved Talus career. Commit a load to Ridge Foundry, prepare the yard and leave Nia in charge while you investigate a gap in the rock layers at North Spur. A researcher would send a prediction to check on another flight. Back at the yard, the work you see and the receipt should tell you what happened.
 
-I’d use **US$50,000** for career engineering ($16,000), the investigation and crew response ($12,000), art and sound ($8,000), independent testing ($9,000) and release preparation ($5,000). I’d ask Unity to help profile a busy landing and review footage of new players. Can they explain a delay without my help? What do they do once the first payment arrives and the instructions stop?
+Of the **US$50,000**, I’d put $16,000 toward career engineering and $12,000 toward the investigation and crew response. I’d use $8,000 for art and sound, $9,000 for independent testing on multiple Windows PCs and $5,000 for release preparation.
+
+I’d ask Unity to help profile a busy landing and review footage of new players. Can they explain a delay without my help? What do they do once the first payment arrives and the instructions stop?
 
 [Read the development plan](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/blob/main/Deep-Orbit-Industries-Development-Plan.md) · [Open all Fellowship materials](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/tag/fellowship-2026)

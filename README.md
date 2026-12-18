@@ -4,7 +4,9 @@
 
 **Deep Orbit Industries** is an open-world space simulation built in Unity 6 for Windows. Design a base, build or buy a ship and explore new worlds for resources. The goal is to put sims, your computer-controlled crew, in charge of the business and its defense while you’re away.
 
-[**Watch the 60-second film**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-60s-Blockade.mp4) (1080p, 213 MB, optional English captions)
+**Launch target · February 2028 on Steam for Windows.** The first release follows one solo career. Repair your ship on the Moon, build a base on Talus and hire a crew that keeps earning money from ore deliveries while you explore.
+
+[**Download the 60-second film**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-60s-Blockade.mp4) (1080p, 213 MB, optional English captions)
 
 [**View the full game pitch**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Deep-Orbit-Industries-Pitch.pdf) (12 slides)   |   [**Read the two-page application brief**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Deep-Orbit-Industries-Application-Brief.pdf)
 
@@ -16,11 +18,20 @@
 
 [**Download both experiences in one ZIP**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-Windows.zip) (Windows x64, 1.53 GB, keyboard and mouse). Extract the whole folder and run `DeepOrbitIndustries.exe`. Choose **1** or **2** on the opening screen.
 
-**1 · A Day on Talus** is the best place to start. Press **N** aboard the Kestrel to switch between dawn and night before takeoff. Walk to either pilot seat, press **F** to sit, then **Space** to take off and survey North Spur. Back at Sunridge, connect power, send a crawler out for ore and choose where to build crew quarters. Hire Ivo to compare bids and Nia to haul the ore. You can walk away and still get paid.
+#### 1. A Day on Talus
 
-After the first sale, Colony Port calls for help. Press **N** to stay on Talus and manage the yard, or **Y** to end the visit and start a separate Freight 04 run. This demo stages the call so you can try it every time.
+Start here to build a working yard and hire your first crew.
 
-**2 · Freight 04** takes you straight to Meridian Grand Station. Press **F** at the desk by the glass, follow the brass line and board the Kestrel. At the mining platform press **Space** to fly direct for 120 MER or **E** to take the ore for 144 MER. Ride the repaired lift and sign by the café window.
+1. **Fly the Kestrel.** Before takeoff, **N** switches between dawn and night. Walk to either seat and press **F** to sit, then **Space** to lift off. Hold **W** to reach North Spur, press **F** to scan and hold **W** to fly home. **Space** starts the landing and **F** opens the hatch.
+2. **Set up Sunridge.** At the permit post, follow the **E** prompts to connect power, release the mining crawler and hire Nia to finish the loader. Press **E** to plan crew quarters. Move the footprint with **WASD** and press **F** to build on a clear site.
+3. **Make your first sale.** Once the quarters are ready, press **E** to hire Ivo. He compares bids and sends Nia to deliver 12 kg of ore. Hold **Shift** during waits to run the yard at 8× speed.
+4. **Read the call.** After the sale, press **E** to read Colony Port’s message. Press **N** to stay on Talus or **Y** to end the visit and start a separate Freight 04 run. If you stay, **M** opens yard management at the permit post and **Y** reopens the call.
+
+#### 2. Freight 04
+
+At Meridian Grand Station, press **F** at the freight desk by the glass. Follow the brass line and press **F** at the Kestrel hatch. Protect the tender until the crane transfers the motor to your hauler.
+
+At the mining platform, press **Space** to fly direct for **120 MER** or **E** to collect 12 kg of ore for **144 MER total**. If you stop for ore, secure the lower deck first. Both routes lead to the bridge. Hold it until the repair is complete, then press **F** at the lift and **F** by the café window to sign for payment.
 
 Press **Esc** to pause, then **F1** to return to the menu. Each run starts fresh. The included `START HERE.txt` explains both control schemes.
 

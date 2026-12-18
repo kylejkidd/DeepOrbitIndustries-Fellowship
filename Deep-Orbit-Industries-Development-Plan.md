@@ -8,6 +8,12 @@ I want players to design bases, build or buy ships and explore new worlds for re
 
 The solo career already lets Ivo choose a buyer and dispatch Nia with a load while the pilot explores. In a separate defense prototype, Nia’s crew can hold a depot on its own. A second prototype gives the pilot one pallet before a rival arrives. Spend it on shelter to avoid an inspection, add 4 kg of storage or keep the materials.
 
+## What ships in February 2028
+
+I’m targeting a complete solo career on Steam for Windows. A new pilot can repair the ship on the Moon, establish a working base on Talus and hire a crew to earn repeat income from ore deliveries while the pilot explores.
+
+My release test starts with a clean install. I’ll follow two shipments through a trip away from the yard and a saved game, check that the crew follows the player’s instructions and verify that each delivery pays once. I’ll also test an older save. If time gets tight, I’ll shorten the optional investigation to a written reply and one return clue. Community servers and additional locations can follow later.
+
 ## The decision I’d bring into the career
 
 I’d use the grant to put the pallet decision into a base the player has already built. Prepare a shipment for Ridge Foundry, leave Nia in charge and investigate an optional clue at North Spur. The test is whether players can look at the yard and explain what happened to the order when they return.
@@ -25,7 +31,7 @@ I want encounters to arise from changing supplies, demand and independent crew d
 | Release preparation | $5,000 | Prepare Steam store artwork, a captioned trailer from the tested career and a clean installation check. |
 | **Total** | **$50,000** | **One connected route through a commercial Windows release.** |
 
-The first two lines together cover $28,000 in development. These figures are proposed allocations against the gross grant. I’d confirm costs and the final scope before commissioning work.
+The first two lines give me $28,000 to connect the shipment decision and field investigation in one saved career. I’d pay independent testers to try the route without coaching and explain the result from the yard and the receipt. These figures are proposed allocations against the gross grant. I’d confirm costs and the final scope before commissioning work.
 
 ## Delivery schedule
 
@@ -40,5 +46,3 @@ The first two lines together cover $28,000 in development. These figures are pro
 ## Where Unity can help
 
 I’d like a Unity profiling review of the return flight and landing, feedback on the point where the player takes over from the tutorial, and help choosing the clearest gameplay sequence for the Steam page.
-
-If the schedule tightens, I’d keep the investigation to a written reply and a single return clue. I’d protect time for testing save compatibility and the first two paid deliveries before adding another site.
