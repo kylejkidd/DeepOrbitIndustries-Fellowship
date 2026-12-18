@@ -25,17 +25,21 @@ Sims are computer-controlled people with jobs in the world. My goal is to let yo
 
 **Sell what you learn.** In the Lantern Street career, fly through a narrow pass, prove the route saves fuel and sell your recorded turns. Ride with the buyer and watch another pilot take your line through the rocks.
 
+## How a story could start without a mission prompt
+
+In the career, a mill pays extra when it has no ore in stock or on the way. A rival shipment can close that opportunity before you get there. If crates pile up on the apron, the mill may even decide it’s cheaper to buy its own hauler. You can be the one who designs it.
+
+[Freight 04](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/tag/fellowship-2026) imagines how a shortage could escalate. A lift breaks. The foundry is down to its last bin. A rival mine has a reason to keep prices high, and raiders turn up. You’re carrying the replacement motor when a miner calls. Can you take some ore too?
+
+I want that call to depend on who’s nearby, what they’re carrying and what the port needs. On another day a sim might beat you to the sale and you’d never hear the call.
+
+The standalone demo stages the incident so reviewers can replay it. Stop for ore and you reach the quay with the motor still on the crane. Fly direct and the crew has already unloaded it. Either way, you ride the lift you helped fix. The [pitch deck](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Deep-Orbit-Industries-Pitch.pdf) shows the wider game’s base building, crew management and walkable ship interiors.
+
 ## Audience and release
 
 I’m building for players who enjoy making things as much as flying them. The campaign teaches the tools through jobs, then the same pilot can keep building a business in the solo sandbox. The game also supports local network play, including a second player operating a ship’s guns. Community servers are a longer-term goal.
 
 I plan to self-publish on Steam for Windows in **February 2028** after a Windows beta in late 2027. The first release focuses on the solo career. The project has no outside funding or signed publishing or distribution arrangements.
-
-## One playable example
-
-[Freight 04](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/tag/fellowship-2026) shows how a choice in space changes what you do on foot. Fly a lift motor straight to Colony Port for 120 MER, or collect ore for an extra 24 MER and defend the crane while it unloads. Ride the lift you helped repair. From the café, watch the empty container leave the quay.
-
-This standalone demo takes you straight from boarding to flight. The base tools, walkable ship interiors and crew management in the [pitch deck](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Deep-Orbit-Industries-Pitch.pdf) come from the wider game.
 
 ## What the Fellowship would change
 

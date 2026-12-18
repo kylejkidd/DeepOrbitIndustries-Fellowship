@@ -10,9 +10,11 @@
 | --- | --- |
 | ![Sunridge hauler cutaway with the path from the airlock to the helm](https://raw.githubusercontent.com/kylejkidd/DeepOrbitIndustries-Fellowship/main/media/sunridge-hull.jpg) | ![First-person view from the cargo hold past the workbench toward the cockpit](https://raw.githubusercontent.com/kylejkidd/DeepOrbitIndustries-Fellowship/main/media/sunridge-cabin.jpg) |
 
-### Freight 04, one playable example
+### How a broken lift could start a blockade
 
-In *Blockade*, follow the **orange container marked 04**. It holds a new motor for Colony Port’s broken freight lift. The smaller yellow bin carries extra ore. Stopping for it pays more, but leaves the crew unloading the motor under fire.
+A mill short of ore pays a premium. If the lift at Colony Port fails, a rival mine could profit by keeping other suppliers out. That’s the kind of encounter I want to grow out of the simulation. **Freight 04** stages one example so you can replay it.
+
+In the film, follow the **orange container marked 04**. It holds the new lift motor. When a miner offers a small yellow bin of ore, the pilot stops to collect it. That delay leaves the crew unloading the motor under fire.
 
 - [**Open the illustrated viewing guide**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-Blockade-Viewing-Guide.pdf) for the radio story, timed frames, both routes and a look inside the two ships.
 - [**Download the 60-second film**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-60s-Blockade.mp4) (1080p MP4, 135 MB, optional English captions).
