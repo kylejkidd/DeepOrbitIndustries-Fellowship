@@ -1,29 +1,34 @@
 # Deep Orbit Industries
 
-**Unity Fellowship 2026**  ·  Freight 04  ·  Windows PC
+[**Open the Unity Fellowship 2026 release with all seven materials**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/tag/fellowship-2026)
 
-The freight lift at Colony Port has failed. The foundry has one bin of ore left. You’re carrying the replacement motor when a mining crew asks you to stop for twelve kilos of ore. Is it worth the delay?
+**Deep Orbit Industries** is an open-world space simulation built in Unity 6 for Windows. Design a base, build or buy a ship and explore new worlds for resources. The goal is to put sims, your computer-controlled crew, in charge of the business and its defense while you’re away.
 
-[**Open the Fellowship release with all six files**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/tag/fellowship-2026)
+[**View the full game pitch**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Deep-Orbit-Industries-Pitch.pdf) (12 slides)   |   [**Read the two-page application brief**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Deep-Orbit-Industries-Application-Brief.pdf)
 
-### Watch or play
-
-- [**Download the 60-second trailer**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-60s-Blockade.mp4) · *Freight 04 — Blockade* · MP4, 135 MB · 1080p with English captions
-- [**Download the Windows demo**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-Windows.zip) · Windows x64 · ZIP, 1.34 GB · Keyboard and mouse
-
-### Read the application
-
-| Material | What’s inside |
+| Plan the hauler in the shipyard | Walk through the finished cabin |
 | --- | --- |
-| [Application brief](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Deep-Orbit-Industries-Application-Brief.pdf) | Two-page PDF covering the playable demo, development goals and budget |
-| [Pitch deck](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Deep-Orbit-Industries-Pitch.pdf) | Eight slides showing both routes through Freight 04 and the plans for the full game |
-| [Fellowship application](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/blob/fellowship-2026/Deep-Orbit-Industries-Application.md) | Project vision, playable features, audience, publishing and funding |
-| [Development plan](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/blob/fellowship-2026/Deep-Orbit-Industries-Development-Plan.md) | Proposed use of the $50,000 grant, milestones and testing plans |
+| ![Sunridge hauler cutaway with the path from the airlock to the helm](https://raw.githubusercontent.com/kylejkidd/DeepOrbitIndustries-Fellowship/main/media/sunridge-hull.jpg) | ![First-person view from the cargo hold past the workbench toward the cockpit](https://raw.githubusercontent.com/kylejkidd/DeepOrbitIndustries-Fellowship/main/media/sunridge-cabin.jpg) |
 
-### Start the demo
+### Freight 04, one playable example
 
-1. Extract the entire Windows ZIP. Keep the folders together and run `DeepOrbitIndustries.exe`.
-2. Walk to the freight desk by the glass at Meridian Grand Station. Press **F** to accept the order, then follow the brass line to the Kestrel hatch.
-3. At the mining platform, press **Space** to fly direct or **E** to take the ore. Watch for container 04 when you reach the quay.
+In *Blockade*, follow the **orange container marked 04**. It holds a new motor for Colony Port’s broken freight lift. The smaller yellow bin carries extra ore. Stopping for it pays more, but leaves the crew unloading the motor under fire.
 
-The demo runs separately from career saves. The included `START HERE.txt` covers all five chapters and controls.
+- [**Open the illustrated viewing guide**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-Blockade-Viewing-Guide.pdf) for the radio story, timed frames, both routes and a look inside the two ships.
+- [**Download the 60-second film**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-60s-Blockade.mp4) (1080p MP4, 135 MB, optional English captions).
+- [**Download the Windows demo**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-Windows.zip) (x64 ZIP, 1.34 GB, keyboard and mouse).
+
+The film follows the ore pickup. The standalone demo lets you try either route. Boarding puts you straight into flight. The ship interiors pictured above, base construction and crew management are part of the wider game.
+
+### Application and development
+
+- [**Fellowship application**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/blob/main/Deep-Orbit-Industries-Application.md) covers the game, the audience, what’s playable today and the commercial plan.
+- [**Development plan**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/blob/main/Deep-Orbit-Industries-Development-Plan.md) covers the proposed US$50,000 budget, milestones and testing.
+
+### Play both routes
+
+1. Extract the entire Windows ZIP and run `DeepOrbitIndustries.exe`. Keep the folders together.
+2. Press **F** at the freight desk by the glass. Follow the brass line to the Kestrel hatch and press **F** to board.
+3. At the mining platform press **Space** to fly direct for 120 MER or **E** to take the ore for 144 MER. Ride the repaired lift and sign by the café window.
+
+The included `START HERE.txt` covers all five chapters. Freight 04 uses a separate save.
