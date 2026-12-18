@@ -14,13 +14,15 @@
 
 A mill short of ore pays a premium. If the lift at Colony Port fails, a rival mine could profit by keeping other suppliers out. That’s the kind of encounter I want to grow out of the simulation. **Freight 04** stages one example so you can replay it.
 
-In the film, follow the **orange container marked 04**. It holds the new lift motor. When a miner offers a small yellow bin of ore, the pilot stops to collect it. That delay leaves the crew unloading the motor under fire.
+**The first 16 seconds** take you from Saturn through the walkable Kestrel cabin to a base on Talus and a prospecting flight over Mars. The crew handles the business while the pilot explores.
 
-- [**Open the illustrated viewing guide**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-Blockade-Viewing-Guide.pdf) for the radio story, timed frames, both routes and a look inside the two ships.
-- [**Download the 60-second film**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-60s-Blockade.mp4) (1080p MP4, 135 MB, optional English captions).
+**At Meridian Grand Station**, a call comes in. Follow the orange container marked **04**. It holds a lift motor. When a miner offers a small yellow bin of ore, the pilot stops to collect it. That delay leaves the crew unloading the motor under fire.
+
+- [**Open the illustrated viewing guide**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-Blockade-Viewing-Guide.pdf) for the opening tour, timed frames, both routes and a look inside the two ships.
+- [**Download the 60-second film**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-60s-Blockade.mp4) (1080p MP4, 151 MB, optional English captions).
 - [**Download the Windows demo**](https://github.com/kylejkidd/DeepOrbitIndustries-Fellowship/releases/download/fellowship-2026/Freight-04-Windows.zip) (x64 ZIP, 1.34 GB, keyboard and mouse).
 
-The film follows the ore pickup. The standalone demo lets you try either route. Boarding puts you straight into flight. The ship interiors pictured above, base construction and crew management are part of the wider game.
+The standalone Windows demo begins at Meridian. The film follows the ore pickup, and the demo lets you try either route. Boarding puts you straight into flight. Ship interiors, base construction and crew management come from the wider game.
 
 ### Application and development
 
